@@ -1,0 +1,48 @@
+{
+  "webgl": {
+    "load": "inline standalone HTML (Chromium file navigation policy)",
+    "panes": {
+      "stock": "webgl",
+      "mod": "webgl",
+      "inspect": "webgl"
+    },
+    "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+    "nonbackground_pixels_in_sample": {
+      "stock": 2171,
+      "mod": 1629,
+      "inspect": 1859
+    },
+    "cross_language_cases": 42,
+    "max_numeric_difference": 2.1316282072803006e-14,
+    "mobile_width": 390,
+    "page_errors": [],
+    "external_requests": [],
+    "local_http_navigation": {
+      "status": 200,
+      "phase_step_verified": true
+    }
+  },
+  "software": {
+    "load": "inline standalone HTML (Chromium file navigation policy)",
+    "panes": {
+      "stock": "software",
+      "mod": "software",
+      "inspect": "software"
+    },
+    "renderer": "2D canvas CPU rasterizer",
+    "nonbackground_pixels_in_sample": {
+      "stock": 2175,
+      "mod": 1630,
+      "inspect": 1867
+    },
+    "cross_language_cases": 42,
+    "max_numeric_difference": 2.1316282072803006e-14,
+    "mobile_width": 390,
+    "page_errors": [],
+    "external_requests": [],
+    "local_http_navigation": {
+      "status": 200,
+      "phase_step_verified": true
+    }
+  }
+}

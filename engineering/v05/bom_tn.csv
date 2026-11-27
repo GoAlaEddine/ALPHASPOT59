@@ -1,0 +1,11 @@
+item,qty,role,unit_price_TND,listing_status,checked,source,decision
+ALPHA 2059 kit,1,existing platform,49.000,sold out,2026-11-27,https://tuni-smart-innovation.com/products/modele-de-jouet-alpha-2059-robot-pour-enfants,Existing kit excluded from incremental cost
+ESP32-C3 Super Mini,1,controller,30.400,in stock,2026-11-27,https://didactico.tn/produit/super-mini-carte-esp32-c3/,Verify pinout and under-shell space
+DRV8833 dual bridge,1,drive stage,37.000,in stock,2026-11-27,https://cothings.net/products/module-de-commande-moteur-2-canaux-drv8833,Measure rail startup and walking current before sizing
+DRV8833 dual bridge,1,alternative source,9.000,out of stock,2026-11-27,https://es-online.tn/index.php/produit/drv8833-driver-moteur-dc-pas-a-pas,Alternative to preceding line
+SG90 positional 180 degree,1,guide or indexed stride option,6.935,available on backorder in retailer metadata,2026-11-27,https://didactico.tn/produit/servo-sg90-9g/,Select only after force and space measurements
+3–6 V N20 gearmotor,1,split-drive packaging candidate,21.000,in stock,2026-11-27,https://2btrading.tn/accueil/3824-moteur-reducteur-waterproof-n20-3-6v.html,Output speed torque and size match unresolved
+TCRT5000 bare reflective sensor,1–2,optional crank index,0.850,price displayed; availability unconfirmed,2026-11-27,https://2btrading.tn/robotique/613-tcrt5000-capteur-infrarouge.html,One per sensed shaft; add resistors and shield
+Power conversion and bulk decoupling,1 set,power,,unselected,,,Size from motor voltage plus measured MCU and actuator peaks
+Local motor cutout and connectors,1 set,interlock,,unselected,,,Select current-rated accessible switch and harness
+Metal guide hardware and replacement moldings,as needed,mechanics,,unquoted,,,Select fit after measurement and service coupon

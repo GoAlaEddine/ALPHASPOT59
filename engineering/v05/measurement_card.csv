@@ -1,0 +1,8 @@
+priority,feature,handover_ids,what_to_record,unit,actual,uncertainty,photo_or_note
+1,Joint map left and right,"M11 M23 M24","Cap-off square side views with ruler in joint plane. Mark nose and L/R. Mark one crank, turn by hand, identify which eye moves and which pin stays still. Also photograph both output ends; record shared shaft, separate outputs or unknown.",photo / observation,,,
+1,Crank radius and upper guide,"M05 M06","Full horizontal crank-pin centre excursion divided by two. With the crank axis as origin record guide dx and dz separately.",mm,,,
+1,Usable front slot and guide,"M07 M09 M10 M11","Inside width between parallel walls; inside total end-to-end length; guide pin outside diameter; slot midpoint relative to lower eye. Record any taper and orientation.",mm,,,
+1,Rear pivot and two rods,"M14 M18 M19","Rear upper to lower centres. Label C1/C2 and measure each rod eye centre to its end-pin centre independently. Include the front axle to rear upper pivot dx and dz.",mm,,,
+2,Axial stack and mounting interference,"M12 M20 M21 M22 M25","Measure along the shaft from the gearbox plate outer face to rod faces, leg faces, pin tips and cap underside. Photograph the neck-to-output-gear region and panel/tray seats with a scale.",mm,,,
+2,Actuator space,"M23 M29","Usable length × width × height inside the closed shell, including horn sweep or second shaft supports, wire bend and lid clearance. Note the shaft diameter and bearing length.",mm,,,
+3,Powered baseline,"M33 M34 M35 M36 M37 M38","After hand rotation is free, record stock supply voltage at motor, crank RPM, walking current and startup peak. Film top and side views on the same floor with a crank mark and scale.",V / mA / rpm / video,,,

@@ -1,0 +1,156 @@
+{
+  "stock_and_guide": {
+    "-1/-0.4": {
+      "shift_mm": -0.4,
+      "side": -1,
+      "front_x_span_mm": 27.59021038137198,
+      "rear_x_span_mm": 26.331162957298368,
+      "max_closure_error_mm": 2.842170943040401e-14,
+      "min_centered_guide_gap_mm": 0.44999999999999973,
+      "max_adjacent_q_step_mm": 0.01571492054243287
+    },
+    "-1/0": {
+      "shift_mm": 0,
+      "side": -1,
+      "front_x_span_mm": 26.22676473225947,
+      "rear_x_span_mm": 26.331162957298368,
+      "max_closure_error_mm": 2.842170943040401e-14,
+      "min_centered_guide_gap_mm": 0.5,
+      "max_adjacent_q_step_mm": 0.01571492054243287
+    },
+    "-1/0.4": {
+      "shift_mm": 0.4,
+      "side": -1,
+      "front_x_span_mm": 25.010020295285017,
+      "rear_x_span_mm": 26.331162957298368,
+      "max_closure_error_mm": 2.842170943040401e-14,
+      "min_centered_guide_gap_mm": 0.44999999999999885,
+      "max_adjacent_q_step_mm": 0.01571492054243287
+    },
+    "1/-0.4": {
+      "shift_mm": -0.4,
+      "side": 1,
+      "front_x_span_mm": 27.59021038137198,
+      "rear_x_span_mm": 26.331162957298368,
+      "max_closure_error_mm": 2.842170943040401e-14,
+      "min_centered_guide_gap_mm": 0.44999999999999973,
+      "max_adjacent_q_step_mm": 0.01571492054243287
+    },
+    "1/0": {
+      "shift_mm": 0,
+      "side": 1,
+      "front_x_span_mm": 26.22676473225947,
+      "rear_x_span_mm": 26.331162957298368,
+      "max_closure_error_mm": 2.842170943040401e-14,
+      "min_centered_guide_gap_mm": 0.5,
+      "max_adjacent_q_step_mm": 0.01571492054243287
+    },
+    "1/0.4": {
+      "shift_mm": 0.4,
+      "side": 1,
+      "front_x_span_mm": 25.010020295285017,
+      "rear_x_span_mm": 26.331162957298368,
+      "max_closure_error_mm": 2.842170943040401e-14,
+      "min_centered_guide_gap_mm": 0.44999999999999885,
+      "max_adjacent_q_step_mm": 0.01571492054243287
+    }
+  },
+  "phases_per_case": 721,
+  "sensitivity_case_count": 192,
+  "sensitivity_pose_count": 138432,
+  "sensitivity_min_guide_clearance": {
+    "-0.4": {
+      "min_mm": -0.2000000000000004,
+      "parameters": {
+        "crank": 2.0,
+        "guide_height": 6.7,
+        "slot_r": 1.65,
+        "guide_r": 1.3,
+        "rod_right": 69.5
+      },
+      "negative_count": 8,
+      "touch_count": 4,
+      "total": 64
+    },
+    "0": {
+      "min_mm": 0.19999999999999907,
+      "parameters": {
+        "crank": 2.0,
+        "guide_height": 7.3,
+        "slot_r": 1.65,
+        "guide_r": 1.3,
+        "rod_right": 69.5
+      },
+      "negative_count": 0,
+      "touch_count": 0,
+      "total": 64
+    },
+    "0.4": {
+      "min_mm": -0.1999999999999995,
+      "parameters": {
+        "crank": 2.0,
+        "guide_height": 7.3,
+        "slot_r": 1.65,
+        "guide_r": 1.3,
+        "rod_right": 69.5
+      },
+      "negative_count": 8,
+      "touch_count": 4,
+      "total": 64
+    }
+  },
+  "worst_one_sided_stock_flank_play_deg": 5.517734373780503,
+  "radial_eye_clearance_mm": 0.25,
+  "leg_to_rod_axial_gap_mm": 0.9000000000000021,
+  "disc_to_rod_axial_gap_mm": 0.5999999999999979,
+  "toggle_and_reach_rejections": [
+    [
+      "unreachable",
+      "rear linkage unreachable or at toggle"
+    ],
+    [
+      "toggle",
+      "rear linkage unreachable or at toggle"
+    ],
+    [
+      "undefined front",
+      "front leg orientation undefined"
+    ]
+  ],
+  "variable_radius_study": {
+    "1.4": {
+      "shift_mm": 0,
+      "side": -1,
+      "front_x_span_mm": 20.431135587176712,
+      "rear_x_span_mm": 20.47992586966837,
+      "max_closure_error_mm": 2.842170943040401e-14,
+      "min_centered_guide_gap_mm": 0.5,
+      "max_adjacent_q_step_mm": 0.012220300473913398
+    },
+    "1.8": {
+      "shift_mm": 0,
+      "side": -1,
+      "front_x_span_mm": 26.22676473225947,
+      "rear_x_span_mm": 26.331162957298368,
+      "max_closure_error_mm": 2.842170943040401e-14,
+      "min_centered_guide_gap_mm": 0.5,
+      "max_adjacent_q_step_mm": 0.01571492054243287
+    },
+    "2.2": {
+      "shift_mm": 0,
+      "side": -1,
+      "front_x_span_mm": 31.990236505205235,
+      "rear_x_span_mm": 32.18230958749067,
+      "max_closure_error_mm": 2.842170943040401e-14,
+      "min_centered_guide_gap_mm": 0.44999999999999973,
+      "max_adjacent_q_step_mm": 0.019212491343629012
+    }
+  },
+  "split_drive_example": {
+    "outside_rpm": 15,
+    "inside_rpm": 12,
+    "relative_drift_deg_per_s": 18,
+    "seconds_to_180_deg_drift": 10
+  },
+  "scope": "Centred rigid branch, body-frame foot endpoints. No slip, force, yaw, motor power, certified print tolerance or physical validation inferred."
+}

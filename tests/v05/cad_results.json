@@ -1,0 +1,44 @@
+{
+  "step_reimport_solids": 40,
+  "valid": true,
+  "relative_volume_difference": 1.637764882547481e-14,
+  "max_placed_pin_axis_error_mm": 2.2469334198890888e-14,
+  "carrier_checks": [
+    {
+      "side": -1,
+      "shift_mm": -0.4,
+      "shoe_to_frame_mm": 0.15,
+      "pin_to_shoe_overlap_mm3": 0
+    },
+    {
+      "side": -1,
+      "shift_mm": 0,
+      "shoe_to_frame_mm": 0.15,
+      "pin_to_shoe_overlap_mm3": 0
+    },
+    {
+      "side": -1,
+      "shift_mm": 0.4,
+      "shoe_to_frame_mm": 0.15,
+      "pin_to_shoe_overlap_mm3": 0
+    },
+    {
+      "side": 1,
+      "shift_mm": -0.4,
+      "shoe_to_frame_mm": 0.15,
+      "pin_to_shoe_overlap_mm3": 0
+    },
+    {
+      "side": 1,
+      "shift_mm": 0,
+      "shoe_to_frame_mm": 0.15,
+      "pin_to_shoe_overlap_mm3": 0
+    },
+    {
+      "side": 1,
+      "shift_mm": 0.4,
+      "shoe_to_frame_mm": 0.15,
+      "pin_to_shoe_overlap_mm3": 0
+    }
+  ]
+}

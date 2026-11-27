@@ -1,0 +1,17 @@
+{
+  "before": 0,
+  "stepped": 5,
+  "solo": true,
+  "explode": 60,
+  "mod": "stock",
+  "mode": "stock",
+  "panes": {
+    "stock": "webgl",
+    "mod": "webgl",
+    "inspect": "webgl"
+  },
+  "errors": [],
+  "load_mode": "inline HTML; file URI blocked by browser policy",
+  "pass": true,
+  "scope": "Smoke checks only; no pixel-level or mechanical collision validation."
+}
