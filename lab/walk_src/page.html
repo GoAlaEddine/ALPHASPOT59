@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <meta name="description" content="Drive the ALPHA 2059 with a contact and friction model powered by the V0.5 linkage geometry.">
+    <title>ALPHA 2059 · Walking simulator</title>
+    <style>
+      :root {
+        color-scheme:light;
+        --ink:#163532; --muted:#4a635c; --line:#c4d1c7; --paper:#f8f7ef;
+        --panel:#fffdf4; --accent:#17675a; --amber:#a84620; --stage:#e8eee5;
+      }
+      * { box-sizing:border-box; }
+      body { margin:0; background:var(--paper); color:var(--ink); font:15px/1.5 Inter,system-ui,sans-serif; }
+      main { max-width:1330px; margin:auto; padding:20px clamp(10px,3vw,42px) 32px; }
+      h1,h2,p { margin:0; }
+      .hero { border-top:4px solid var(--ink); padding:14px 0 15px; }
+      .model { color:var(--accent); font-size:12px; letter-spacing:.12em; font-weight:750; }
+      h1 { font-size:clamp(31px,4.6vw,57px); line-height:1.06; letter-spacing:-.052em; margin:4px 0; }
+      h2 { font-size:15px; }
+      .layout { display:grid; grid-template-columns:minmax(0,1fr) minmax(237px,280px); gap:12px; align-items:start; }
+      .arena,.controls,details { border:1px solid var(--line); border-radius:8px; overflow:hidden; background:var(--panel); }
+      .arena-bar,.group { display:flex; flex-wrap:wrap; align-items:center; gap:6px; }
+      .arena-bar { justify-content:space-between; padding:8px 11px; border-bottom:1px solid var(--line); }
+      button,select { font:650 13px/1.35 Inter,system-ui,sans-serif; color:var(--ink); }
+      button { min-height:36px; padding:6px 10px; border:1px solid #a9bdb1; border-radius:6px; background:var(--panel); cursor:pointer; }
+      button:hover { border-color:var(--accent); }
+      button[aria-pressed="true"] { color:white; border-color:var(--accent); background:var(--accent); }
+      button:focus-visible,select:focus-visible,input:focus-visible { outline:3px solid #4888af; outline-offset:2px; }
+      .status { font-size:13px; font-weight:700; }
+      .stage { height:clamp(315px,44vw,570px); position:relative; background:var(--stage); }
+      canvas { position:absolute; inset:0; display:block; width:100%; height:100%; }
+      #scene { touch-action:none; cursor:grab; }
+      #scene:active { cursor:grabbing; }
+      #overlay { pointer-events:none; }
+      .readings { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); border-top:1px solid var(--line); }
+      .reading { padding:8px 11px; min-width:0; }
+      .reading+.reading { border-left:1px solid var(--line); }
+      .reading span { display:block; font-size:12px; color:var(--muted); }
+      output { font-variant-numeric:tabular-nums; font-weight:700; }
+      .controls { padding:13px; display:grid; gap:10px; }
+      .pad { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:6px; }
+      .pad button { min-height:48px; padding:4px 5px; display:grid; align-content:center; place-items:center; }
+      .pad kbd { font:11px ui-monospace,monospace; opacity:.82; }
+      .forward { grid-column:2; }
+      .left { grid-row:2; grid-column:1; }
+      .stop { grid-row:2; grid-column:2; }
+      .right { grid-row:2; grid-column:3; }
+      .fields { display:grid; grid-template-columns:1fr 1fr; gap:7px; }
+      .fields label { display:block; font-weight:650; font-size:12px; }
+      select { display:block; margin-top:3px; width:100%; min-height:36px; background:var(--panel); border:1px solid #a9bdb1; border-radius:5px; padding:5px 4px; }
+      .guide-readout { display:flex; flex-wrap:wrap; justify-content:space-between; column-gap:5px; color:var(--muted); font-size:12px; }
+      .small { color:var(--muted); font-size:12px; }
+      .extras { justify-content:space-between; border-top:1px solid var(--line); padding-top:8px; font-size:12px; }
+      input[type="checkbox"] { accent-color:var(--accent); }
+      .legend { display:flex; flex-wrap:wrap; gap:4px 14px; align-items:center; margin-top:7px; }
+      .legend span { display:inline-flex; align-items:center; gap:5px; }
+      .dot { width:8px; height:8px; background:var(--accent); display:inline-block; border-radius:50%; }
+      .dot.slip { background:var(--amber); }
+      details { margin-top:10px; padding:8px 11px; font-size:13px; }
+      details summary { cursor:pointer; font-weight:650; }
+      details p { margin-top:6px; }
+      @media(max-width:780px) {
+        .layout { grid-template-columns:minmax(0,1fr); }
+        .stage { height:clamp(250px,64vw,435px); }
+        .controls { padding:9px 11px; }
+        .pad { grid-template-columns:repeat(4,minmax(0,1fr)); }
+        .pad button { grid-row:auto; grid-column:auto; }
+        .reading { padding:6px 7px; }
+      }
+      @media(pointer:coarse) { button,select { min-height:44px; } }
+    </style>
+  </head>
+  <body>
+    <main>
+      <header class="hero">
+        <p class="model">ALPHA 2059 · V0.5</p>
+        <h1>Walking simulator</h1>
+      </header>
+      <div class="layout">
+        <section class="arena" aria-label="Simulation arena">
+          <div class="arena-bar">
+            <span id="status" class="status" role="status">Standing</span>
+            <div class="group" role="group" aria-label="Camera">
+              <button type="button" data-camera="follow" aria-pressed="true">Follow</button>
+              <button type="button" data-camera="fixed" aria-pressed="false">Fixed</button>
+              <button type="button" data-camera="overhead" aria-pressed="false">Overhead</button>
+            </div>
+          </div>
+          <div class="stage">
+            <canvas id="scene" aria-label="ALPHA 2059 model walking across a gridded floor"></canvas>
+            <canvas id="overlay" aria-hidden="true"></canvas>
+          </div>
+          <div class="readings">
+            <div class="reading"><span>Speed</span><output id="speed">0 mm/s</output></div>
+            <div class="reading"><span>Heading</span><output id="heading">0.0°</output></div>
+            <div class="reading"><span>From start</span><output id="distance">0 mm</output></div>
+            <div class="reading"><span>Sim time</span><output id="elapsed">0.0 s</output></div>
+          </div>
+        </section>
+        <section class="controls" aria-labelledby="controller">
+          <h2 id="controller">Controller</h2>
+          <div class="pad" role="group" aria-label="Drive command">
+            <button class="forward" type="button" data-command="forward" aria-pressed="false"><span>Forward</span><kbd>W</kbd></button>
+            <button class="left" type="button" data-command="left" aria-pressed="false"><span>Left</span><kbd>A</kbd></button>
+            <button class="stop" type="button" data-command="stop" aria-pressed="true"><span>Stop</span><kbd>Space</kbd></button>
+            <button class="right" type="button" data-command="right" aria-pressed="false"><span>Right</span><kbd>D</kbd></button>
+          </div>
+          <div class="guide-readout">
+            <span>Left guide <output id="leftGuide">0.00 mm</output></span>
+            <span>Right guide <output id="rightGuide">0.00 mm</output></span>
+          </div>
+          <div class="fields">
+            <div>
+              <label for="floorType">Floor</label>
+              <select id="floorType">
+                <option value="smooth">Smooth floor</option>
+                <option value="mat">Rubber mat</option>
+                <option value="slick">Low grip</option>
+              </select>
+            </div>
+            <div>
+              <label for="rate">Time scale</label>
+              <select id="rate">
+                <option value="1">1× real time</option>
+                <option value="2" selected>2×</option>
+                <option value="3">3×</option>
+              </select>
+            </div>
+          </div>
+          <div class="group extras">
+            <label><input id="contacts" type="checkbox" checked> Foot contacts</label>
+            <button id="reset" type="button">Reset</button>
+          </div>
+        </section>
+      </div>
+      <div class="legend small">
+        <span><i class="dot" aria-hidden="true"></i> Gripping</span>
+        <span><i class="dot slip" aria-hidden="true"></i> Slipping</span>
+        <span>Drag to orbit · scroll or pinch to zoom</span>
+      </div>
+      <details>
+        <summary>Physics assumptions</summary>
+        <p>The four linkage-driven feet push on a level floor. Gravity, spring-damped contacts, and grip and slip forces move and rotate the body. The model uses an estimated 130 g mass and a speed-controlled crank at 60 rpm.</p>
+        <p>In this contact model, the nose tends to turn toward the lowered guide at the reference settings. Each guide travels 0.40 mm. Floor grip and crank phase affect the result. The physical dog’s turning direction and actuator capacity still need a bench test.</p>
+      </details>
+    </main>
+    <script>
+      /*__DATA__*/
+      /*__MOTION__*/
+      /*__RENDERER__*/
+      /*__PHYSICS__*/
+      /*__SIMULATOR__*/
+    </script>
+  </body>
+</html>
