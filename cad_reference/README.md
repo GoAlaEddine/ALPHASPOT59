@@ -1,0 +1,3 @@
+# Reference geometry — DO NOT PRINT
+
+The OBJ is a direct export of V04's stock triangles transformed into the phase-0 assembled pose; groups have the original part IDs and MTL colors. Units mm, +X nose, +Y left, Z up. 17,220 triangles. It has no solid topology, mechanical mates, reliable wall validation or manufacturing tolerance. The geometry is not a scan and can contain overlaps or open/non-manifold surfaces. Use for visual alignment only; reconstruct with measured parametric solids. `v04_parameters_and_parts.json` is generated from V04, not a physical parts catalog. Run `node tests/check_and_export.mjs` from the repository to regenerate.

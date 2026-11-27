@@ -1,0 +1,28 @@
+{
+  "source": "unchanged V04 HTML",
+  "samples": 2884,
+  "worstClosureMm": 4.263256414560601e-14,
+  "reportedSweep": {
+    "min": 0.49999999999999956,
+    "maxE": 4.263256414560601e-14,
+    "minMod": 0.07000000000000006,
+    "minEye": 0.9500000000000028,
+    "minRod": 2.0500000000000025,
+    "minFoot": -2.56865831318418,
+    "maxFoot": 4.745136970981598
+  },
+  "constantsMm": {
+    "F": 34,
+    "B": -36,
+    "Z": 44,
+    "H": 7,
+    "L": 70,
+    "R": 1.8,
+    "Y": 24.2,
+    "RY": 19.4,
+    "PR": 1.4,
+    "GR": 1.25,
+    "SR": 1.75
+  },
+  "scope": "Analytic closure and selected gaps only; not collision, dynamics, or measured factory accuracy."
+}

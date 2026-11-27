@@ -1,0 +1,43 @@
+id,assembly,measurement,unit,V04_estimate,actual,uncertainty,method_or_notes,status
+M01,body,overall length,mm,120,,,caliper or ruler; verify variant,unmeasured
+M02,body,overall width,mm,60,,,including caps,unmeasured
+M03,body,overall height,mm,75,,,including panel,unmeasured
+M04,drive,front to rear lower pin nominal distance,mm,70,,,check datums,unmeasured
+M05,front,crank eccentric radius,mm,1.8,,,axis to pin center,unmeasured
+M06,front,guide to crank axis distance,mm,7,,,verify orientation,unmeasured
+M07,front,guide pin diameter,mm,2.5,,,caliper,unmeasured
+M08,front,drive pin diameter,mm,2.8,,,caliper,unmeasured
+M09,front,slot width,mm,3.5,,,caliper,unmeasured
+M10,front,slot overall length,mm,7.8,,,end to end,unmeasured
+M11,front,slot orientation,deg,,,,photo and datum,unmeasured
+M12,front,leg thickness at hip,mm,5.8,,,caliper,unmeasured
+M13,front,drive eye bore diameter,mm,3.3,,,caliper,unmeasured
+M14,rear,upper pivot to lower eye distance,mm,7,,,caliper,unmeasured
+M15,rear,pivot diameter,mm,2.5,,,caliper,unmeasured
+M16,rear,pivot bore diameter,mm,3,,,caliper,unmeasured
+M17,rear,lower bore diameter,mm,3.3,,,caliper,unmeasured
+M18,rod C1,center to center,mm,70,,,measure separate from C2,unmeasured
+M19,rod C2,center to center,mm,70,,,measure separate from C1,unmeasured
+M20,rod,web thickness and profile,mm,,,,scaled photo and caliper,unmeasured
+M21,hip,cap depth and inner diameter,mm,,,,both front/rear,unmeasured
+M22,hip,free axial clearance behind cap,mm,,,,assembled at all phases,unmeasured
+M23,drive,shaft diameter and bearing length,mm,,,,verify common or separate,unmeasured
+M24,drive,output phase offset left/right,deg,180,,,mark disc and video,unmeasured
+M25,gearbox,outer XYZ dimensions,mm,,,,caliper,unmeasured
+M26,gearbox,tooth counts and gear type,count,,,,inspect if safe,unmeasured
+M27,drive,reduction ratio,ratio,,,,count rotations,unmeasured
+M28,body,available electronics XYZ volume,mm,,,,under shell and tray,unmeasured
+M29,body,available servo/second motor XYZ volume,mm,,,,including motion envelope,unmeasured
+M30,body,ground clearance min full cycle,mm,,,,video or gauge,unmeasured
+M31,body,stock mass,g,,,,with battery,unmeasured
+M32,body,center of mass x/y,mm,,,,balance test,unmeasured
+M33,motor,nominal motor voltage,V,,,,marking or stock power measurement,unmeasured
+M34,motor,no-load current,mA,,,,current-limited supply,unmeasured
+M35,motor,walking current,mA,,,,record peak and mean,unmeasured
+M36,motor,startup peak current,mA,,,,current-limited brief capture,unmeasured
+M37,drive,walking output rpm,rpm,,,,video/index,unmeasured
+M38,gait,ground-contact phase and foot paths,deg/mm,,,,scaled video,unmeasured
+M39,gait,straight drift and forward speed,deg/mm/s,,,,floor test,unmeasured
+M40,gait,reverse feasibility,yes/no,,,,hand turn then low power,unmeasured
+M41,sensor,available reflective track diameter,mm,,,,phase disc photo,unmeasured
+M42,sensor,stationary sensor clearance,mm,,,,include wires,unmeasured

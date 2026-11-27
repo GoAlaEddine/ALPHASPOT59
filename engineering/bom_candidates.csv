@@ -1,0 +1,12 @@
+item,quantity,status,price_TND,source_or_notes
+ALPHA 2059 stock dog,1,retailer lead,49,Tuni Smart Innovation listing out of stock at handover; verify exact Spacenet variant
+ESP32-C3 compact development board,1,candidate,,choose based on available volume and board pinout
+Low-voltage H-bridge,1,candidate,,DRV8837 or DRV8833 class; rate after current measurement
+Micro servo OR second geared motor,0-1,architecture dependent,,select by actual torque and package
+Second H-bridge channel,0-1,if dual drive,,may be integrated in dual driver
+TCRT5000 reflective sensor,1-2,optional historical lead,0.85,2B Trading prior listing; verify before ordering
+CNY70 reflective sensor,0-1,optional alternative historical lead,1.50,Electronic Shop prior listing; verify
+Resistors and decoupling,as needed,candidate,,150 ohm and 10k optical test starting values
+Power pack/regulator/switch,1 set,not selected,,size after measured peak load and available space
+Printed replacements and fit coupon,TBD,not designed,,quote after measured CAD
+Metal pins/washers/fasteners,TBD,not selected,,reuse originals where appropriate

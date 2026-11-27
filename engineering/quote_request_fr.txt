@@ -1,0 +1,14 @@
+Bonjour,
+
+Je développe une modification mécanique compacte pour un petit robot quadrupède éducatif ALPHA 2059 (environ 120 × 60 × 75 mm). Le projet consiste à fabriquer quelques petites pièces fonctionnelles de liaison et de guidage afin d'intégrer un système de direction discret, tout en conservant le mécanisme et l'apparence du robot d'origine.
+
+Avant de finaliser les fichiers, pourriez-vous m'indiquer :
+- les procédés et matériaux disponibles pour des pièces mécaniques de petite taille soumises à des mouvements répétés ;
+- la précision dimensionnelle réelle, notamment pour les petits alésages et rainures, ainsi que les jeux recommandés ;
+- l'épaisseur minimale conseillée, les possibilités de finition ou de reprise des alésages ;
+- le tarif minimum et les délais pour un prototype et un petit échantillon de test de tolérances ;
+- si vous acceptez les fichiers STEP en complément des STL/3MF.
+
+Je vous transmettrai les fichiers cotés et les quantités exactes après validation des dimensions et de la cinématique sur le robot réel. L'objectif est une solution légère, solide, économique et de faible encombrement. Merci de me proposer le matériau et le procédé les mieux adaptés.
+
+Cordialement.

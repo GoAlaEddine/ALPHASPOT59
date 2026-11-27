@@ -1,0 +1,12 @@
+# Instructions for work on ALPHA 2059
+
+- Preserve `lab/ALPHA2059_mechanical_lab_V04.html` as the historical baseline. Build V05+ separately. Keep the stock and modified models independent; synchronize their phase only where meaningful.
+- The objective is a real ESP32 remotely controlled dog, not just a convincing render. Prioritize compactness, cost, original appearance, reversibility, reliability, and accessible fabrication in Tunisia. A compact servo or extra motor is now allowed; minimize actuators and mass, and justify tradeoffs.
+- No underside pivot/lifting platform or wide drag-pad rocker as default solutions: the owner rejected these. No assuming a home 3D printer. Design parts that a local service can quote in small quantities.
+- Treat the current 120 x 60 x 75 mm nominal envelope and all V04 internals as estimates. Use evidence labels (photo-supported / retailer / inferred / measured / validated). Do not silently substitute invented geometry, force values, gear teeth, or gait phases.
+- Acquire or request scaled photos, actual dimensions, currents, and gait before fabrication. Keep an explicit list of unknowns. If data is missing, work on parameterized research models or test coupons, not purported final-fit parts.
+- Use CAD B-rep solids (FreeCAD, CadQuery/OCP, or an equivalent installed tool); separate part files, stable axes/datums, named parameters, source scripts, STEP for editable geometry, STL/3MF for printing only after validation. Check tools actually available rather than assume browser CAD access.
+- Run kinematic closure, swept clearance, ground-contact/dynamics, power, and fail-safe tests as relevant. Report what was actually run, and limitations. Do not claim a steering effect from stride changes alone.
+- Keep the HTML offline, with stock pane, modification pane, and part-by-part inspector, separate orbit cameras, synchronized phase, manual stepping, cutaway, explode, measurement and collision controls. Test all modes in a real browser if possible.
+- Stop the drive on command timeout, brownout recovery, invalid command or fault. Do not publish remote controls without a local safety stop. Protect the original toy motor from overvoltage and stalls.
+- Do not submit fabrication quotes, order parts, or send user details unless explicitly authorized. Do not upload the whole handover ZIP to a print service; use a separate fabrication-only package.

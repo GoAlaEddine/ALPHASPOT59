@@ -1,0 +1,664 @@
+{
+  "constantsMm": {
+    "F": 34,
+    "B": -36,
+    "Z": 44,
+    "H": 7,
+    "L": 70,
+    "R": 1.8,
+    "Y": 24.2,
+    "RY": 19.4,
+    "PR": 1.4,
+    "GR": 1.25,
+    "SR": 1.75
+  },
+  "parts": {
+    "pan": {
+      "name": "Lower black chassis",
+      "kind": "body",
+      "center": [
+        0,
+        0,
+        44
+      ],
+      "desc": "Approximate hollow lower body; no solid block through drivetrain.",
+      "ex": [
+        0,
+        0,
+        -18
+      ]
+    },
+    "top": {
+      "name": "Upper black battery support",
+      "kind": "body",
+      "center": [
+        0,
+        0,
+        57
+      ],
+      "desc": "Upper structural tray above linkage.",
+      "ex": [
+        0,
+        0,
+        17
+      ]
+    },
+    "shell": {
+      "name": "Yellow curved cover",
+      "kind": "body",
+      "center": [
+        0,
+        0,
+        64
+      ],
+      "desc": "Outer styling from listing photos; dimensions estimated.",
+      "ex": [
+        0,
+        0,
+        34
+      ]
+    },
+    "solar": {
+      "name": "Solar panel",
+      "kind": "power",
+      "center": [
+        0,
+        0,
+        73
+      ],
+      "desc": "Solar panel and mounting frame; two AAA cells are alternate supply.",
+      "ex": [
+        0,
+        0,
+        49
+      ]
+    },
+    "battery": {
+      "name": "AAA battery tray",
+      "kind": "power",
+      "center": [
+        -3,
+        0,
+        59
+      ],
+      "desc": "Battery bay; contacts omitted from kinematic model.",
+      "ex": [
+        0,
+        0,
+        25
+      ]
+    },
+    "cell-1": {
+      "name": "AAA cell 1",
+      "kind": "power",
+      "center": [
+        -3,
+        -5.8,
+        63.3
+      ],
+      "desc": "Illustrative removable cell, not included with kit.",
+      "ex": [
+        0,
+        -6,
+        32
+      ]
+    },
+    "cell1": {
+      "name": "AAA cell 2",
+      "kind": "power",
+      "center": [
+        -3,
+        5.8,
+        63.3
+      ],
+      "desc": "Illustrative removable cell, not included with kit.",
+      "ex": [
+        0,
+        6,
+        32
+      ]
+    },
+    "head": {
+      "name": "Yellow nose",
+      "kind": "body",
+      "center": [
+        50,
+        0,
+        51
+      ],
+      "desc": "Molded outer nose; cosmetic reconstruction.",
+      "ex": [
+        25,
+        0,
+        0
+      ]
+    },
+    "frontplate-1": {
+      "name": "Front shoulder plate R",
+      "kind": "case",
+      "center": [
+        34,
+        -13.8,
+        47.5
+      ],
+      "desc": "Fixed bearing and guide support; outer profile estimated.",
+      "ex": [
+        0,
+        -8,
+        0
+      ]
+    },
+    "rearplate-1": {
+      "name": "Rear shoulder plate R",
+      "kind": "case",
+      "center": [
+        -36,
+        -13.8,
+        51
+      ],
+      "desc": "Rear fixed rocker pivot support, not a second driven axle.",
+      "ex": [
+        0,
+        -8,
+        0
+      ]
+    },
+    "frontplate1": {
+      "name": "Front shoulder plate L",
+      "kind": "case",
+      "center": [
+        34,
+        13.8,
+        47.5
+      ],
+      "desc": "Fixed bearing and guide support; outer profile estimated.",
+      "ex": [
+        0,
+        8,
+        0
+      ]
+    },
+    "rearplate1": {
+      "name": "Rear shoulder plate L",
+      "kind": "case",
+      "center": [
+        -36,
+        13.8,
+        51
+      ],
+      "desc": "Rear fixed rocker pivot support, not a second driven axle.",
+      "ex": [
+        0,
+        8,
+        0
+      ]
+    },
+    "rearBridge": {
+      "name": "Rear fixed crossmember",
+      "kind": "case",
+      "center": [
+        -36,
+        0,
+        51
+      ],
+      "desc": "Hypothetical chassis crossmember supporting the two rear pivot bearings.",
+      "ex": [
+        -13,
+        0,
+        0
+      ]
+    },
+    "neck": {
+      "name": "Nose mounting bridge",
+      "kind": "body",
+      "center": [
+        43,
+        0,
+        51
+      ],
+      "desc": "Fixed mounting connection between the front housing and nose; approximate.",
+      "ex": [
+        10,
+        0,
+        8
+      ]
+    },
+    "gearcase": {
+      "name": "Front gearbox casing",
+      "kind": "case",
+      "center": [
+        27,
+        0,
+        44
+      ],
+      "desc": "Open-sided representative gearbox. The assembly photo does not disclose exact tooth count.",
+      "ex": [
+        8,
+        0,
+        14
+      ]
+    },
+    "motor": {
+      "name": "DC motor",
+      "kind": "drive",
+      "center": [
+        7,
+        0,
+        44
+      ],
+      "desc": "Longitudinal motor position approximated. Motor shaft and output axis are separate.",
+      "ex": [
+        -15,
+        0,
+        0
+      ]
+    },
+    "motorShaft": {
+      "name": "Motor shaft",
+      "kind": "drive",
+      "center": [
+        20,
+        0,
+        44
+      ],
+      "desc": "Illustrative shaft; actual gear reduction not known.",
+      "ex": [
+        -4,
+        0,
+        0
+      ]
+    },
+    "bevelIn": {
+      "name": "Input bevel proxy",
+      "kind": "drive",
+      "center": [
+        30,
+        0,
+        44
+      ],
+      "desc": "Pitch-cone envelope only. Actual gear teeth, reduction and internal layout are unverified.",
+      "ex": [
+        -7,
+        0,
+        0
+      ]
+    },
+    "bevelOut": {
+      "name": "Output bevel proxy",
+      "kind": "drive",
+      "center": [
+        34,
+        4,
+        44
+      ],
+      "desc": "Pitch-cone envelope only. Actual gear teeth, reduction and internal layout are unverified.",
+      "ex": [
+        0,
+        7,
+        0
+      ]
+    },
+    "axle": {
+      "name": "Front transverse axle",
+      "kind": "drive",
+      "center": [
+        34,
+        0,
+        44
+      ],
+      "desc": "One rotating shaft drives both side cranks; phase difference is an assumption.",
+      "ex": [
+        10,
+        0,
+        -8
+      ]
+    },
+    "crank-1": {
+      "name": "Front eccentric disc R",
+      "kind": "drive",
+      "center": [
+        34,
+        -16.8,
+        44
+      ],
+      "desc": "Offset pin rotates with the disc; eccentricity is fixed in this stock model.",
+      "ex": [
+        0,
+        -11,
+        0
+      ]
+    },
+    "fp-1": {
+      "name": "Front crank pin R",
+      "kind": "pin",
+      "center": [
+        35.8,
+        -22,
+        44
+      ],
+      "desc": "Common pin through rod eye and lower front leg bore.",
+      "ex": [
+        0,
+        -18,
+        0
+      ]
+    },
+    "fg-1": {
+      "name": "Fixed front guide R",
+      "kind": "pin",
+      "center": [
+        34,
+        -22,
+        51
+      ],
+      "desc": "Stationary guide passes through slotted upper hole.",
+      "ex": [
+        0,
+        -22,
+        0
+      ]
+    },
+    "rp-1": {
+      "name": "Rear fixed pivot R",
+      "kind": "pin",
+      "center": [
+        -36,
+        -22,
+        51
+      ],
+      "desc": "Stationary rear pivot through upper round bore.",
+      "ex": [
+        0,
+        -21,
+        0
+      ]
+    },
+    "rod-1": {
+      "name": "C2 connecting rod",
+      "kind": "rod",
+      "center": [
+        0,
+        -19.4,
+        44
+      ],
+      "desc": "Constant-length rod, front eye and rear integral pin. Dogleg profile estimated from assembly drawing.",
+      "ex": [
+        0,
+        -12,
+        -3
+      ]
+    },
+    "rpin-1": {
+      "name": "Rear rod-end pin R",
+      "kind": "pin",
+      "center": [
+        -36,
+        -24,
+        44
+      ],
+      "desc": "Pin is fixed to rod end and rotates with the rod; separate mesh only for inspection.",
+      "ex": [
+        0,
+        -18,
+        -3
+      ]
+    },
+    "fl-1": {
+      "name": "Front slotted leg R",
+      "kind": "leg",
+      "center": [
+        34,
+        -24.2,
+        31
+      ],
+      "desc": "Lower round drive eye; upper capsule slot. Both openings are actual holes.",
+      "ex": [
+        8,
+        -15,
+        0
+      ]
+    },
+    "fc-1": {
+      "name": "Hip snap cover front R",
+      "kind": "cap",
+      "center": [
+        34,
+        -28.2,
+        47.5
+      ],
+      "desc": "Separate shallow cap. Rim seats outside the leg cavity; pins end below the cover.",
+      "ex": [
+        0,
+        -25,
+        0
+      ]
+    },
+    "rl-1": {
+      "name": "Rear pivot leg R",
+      "kind": "leg",
+      "center": [
+        -36,
+        -24.2,
+        31
+      ],
+      "desc": "Two round bores; upper pivot fixed, lower bore receives rod pin.",
+      "ex": [
+        -8,
+        -15,
+        0
+      ]
+    },
+    "rc-1": {
+      "name": "Hip snap cover rear R",
+      "kind": "cap",
+      "center": [
+        -36,
+        -28.2,
+        47.5
+      ],
+      "desc": "Separate shallow cap. Rim seats outside the leg cavity; pins end below the cover.",
+      "ex": [
+        0,
+        -25,
+        0
+      ]
+    },
+    "shim-1": {
+      "name": "Experimental guide sleeve R",
+      "kind": "mod",
+      "center": [
+        34,
+        -24,
+        51
+      ],
+      "desc": "Thin hypothetical sleeve, no powered steering claimed.",
+      "ex": [
+        0,
+        -19,
+        0
+      ]
+    },
+    "crank1": {
+      "name": "Front eccentric disc L",
+      "kind": "drive",
+      "center": [
+        34,
+        16.8,
+        44
+      ],
+      "desc": "Offset pin rotates with the disc; eccentricity is fixed in this stock model.",
+      "ex": [
+        0,
+        11,
+        0
+      ]
+    },
+    "fp1": {
+      "name": "Front crank pin L",
+      "kind": "pin",
+      "center": [
+        35.8,
+        22,
+        44
+      ],
+      "desc": "Common pin through rod eye and lower front leg bore.",
+      "ex": [
+        0,
+        18,
+        0
+      ]
+    },
+    "fg1": {
+      "name": "Fixed front guide L",
+      "kind": "pin",
+      "center": [
+        34,
+        22,
+        51
+      ],
+      "desc": "Stationary guide passes through slotted upper hole.",
+      "ex": [
+        0,
+        22,
+        0
+      ]
+    },
+    "rp1": {
+      "name": "Rear fixed pivot L",
+      "kind": "pin",
+      "center": [
+        -36,
+        22,
+        51
+      ],
+      "desc": "Stationary rear pivot through upper round bore.",
+      "ex": [
+        0,
+        21,
+        0
+      ]
+    },
+    "rod1": {
+      "name": "C1 connecting rod",
+      "kind": "rod",
+      "center": [
+        0,
+        19.4,
+        44
+      ],
+      "desc": "Constant-length rod, front eye and rear integral pin. Dogleg profile estimated from assembly drawing.",
+      "ex": [
+        0,
+        12,
+        -3
+      ]
+    },
+    "rpin1": {
+      "name": "Rear rod-end pin L",
+      "kind": "pin",
+      "center": [
+        -36,
+        24,
+        44
+      ],
+      "desc": "Pin is fixed to rod end and rotates with the rod; separate mesh only for inspection.",
+      "ex": [
+        0,
+        18,
+        -3
+      ]
+    },
+    "fl1": {
+      "name": "Front slotted leg L",
+      "kind": "leg",
+      "center": [
+        34,
+        24.2,
+        31
+      ],
+      "desc": "Lower round drive eye; upper capsule slot. Both openings are actual holes.",
+      "ex": [
+        8,
+        15,
+        0
+      ]
+    },
+    "fc1": {
+      "name": "Hip snap cover front L",
+      "kind": "cap",
+      "center": [
+        34,
+        28.2,
+        47.5
+      ],
+      "desc": "Separate shallow cap. Rim seats outside the leg cavity; pins end below the cover.",
+      "ex": [
+        0,
+        25,
+        0
+      ]
+    },
+    "rl1": {
+      "name": "Rear pivot leg L",
+      "kind": "leg",
+      "center": [
+        -36,
+        24.2,
+        31
+      ],
+      "desc": "Two round bores; upper pivot fixed, lower bore receives rod pin.",
+      "ex": [
+        -8,
+        15,
+        0
+      ]
+    },
+    "rc1": {
+      "name": "Hip snap cover rear L",
+      "kind": "cap",
+      "center": [
+        -36,
+        28.2,
+        47.5
+      ],
+      "desc": "Separate shallow cap. Rim seats outside the leg cavity; pins end below the cover.",
+      "ex": [
+        0,
+        25,
+        0
+      ]
+    },
+    "shim1": {
+      "name": "Experimental guide sleeve L",
+      "kind": "mod",
+      "center": [
+        34,
+        24,
+        51
+      ],
+      "desc": "Thin hypothetical sleeve, no powered steering claimed.",
+      "ex": [
+        0,
+        19,
+        0
+      ]
+    },
+    "floor": {
+      "name": "Ground grid",
+      "kind": "floor",
+      "center": [
+        0,
+        0,
+        -5
+      ],
+      "desc": "Reference plane, not contact physics.",
+      "ex": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "axes": "X longitudinal (+front), Y transverse, Z up; units mm; side -1 right, +1 left",
+  "status": "all geometry estimated"
+}
